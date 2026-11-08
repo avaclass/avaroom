@@ -1,5 +1,8 @@
-# AVClass Core
+## Screenshots
+![AVClass Home](assets/avclass-preview.jpg)
+![AVClass Class](assets/avclass-inside-class-preview.jpg)
 
+# AVClass Core
 Self-hosted school and online-class management starter built with PHP 8.3+, MariaDB, PDO and Twig 3.
 
 ## Included in this starter
